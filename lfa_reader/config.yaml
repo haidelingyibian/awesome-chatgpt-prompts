@@ -1,0 +1,54 @@
+# 胶体金层析检测配置文件
+
+# 线条检测配置
+detection:
+  # C线相对位置 (0-1之间，0表示最左侧，1表示最右侧)
+  c_line_position: 0.3
+  
+  # T线相对位置
+  t_line_position: 0.7
+  
+  # 线条检测宽度（相对于图像宽度的比例）
+  line_width: 0.1
+  
+  # 线条高度（相对于图像高度的比例）
+  line_height: 0.8
+  
+  # 最小线条长度（像素）
+  min_line_length: 20
+
+# 判读阈值配置
+thresholds:
+  # C线有效阈值（灰度值）
+  c_line_valid: 50
+  
+  # T线阳性阈值
+  t_line_positive: 40
+  
+  # T线弱阳性阈值
+  t_line_weak: 20
+  
+  # 最小质量分数
+  quality_min: 0.3
+
+# 图像预处理配置
+preprocessing:
+  # 是否降噪
+  denoise: true
+  
+  # 是否增强对比度
+  contrast_enhance: true
+  
+  # 是否旋转校正
+  rotation_correction: true
+  
+  # 调整图像宽度（像素，null表示不调整）
+  resize_width: 800
+
+# 颜色配置
+colors:
+  # 目标颜色 (red, blue, purple)
+  target_color: red
+  
+  # 颜色容差
+  color_tolerance: 30

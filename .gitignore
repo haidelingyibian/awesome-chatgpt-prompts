@@ -2,3 +2,35 @@
 .vscode/
 .DS_Store
 _site/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+ENV/
+env/
+.venv
+
+# LFA Reader specific
+lfa_reader/example_images/
+lfa_reader/example_results/
+lfa_reader/*.jpg
+lfa_reader/*.png
+lfa_reader/*.csv
+lfa_reader/*.json
+lfa_reader/temp_*.jpg
+lfa_reader/lfa_result.jpg
+lfa_reader/example_*.jpg
+lfa_reader/example_*.txt
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
